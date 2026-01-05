@@ -1,277 +1,1014 @@
 <!DOCTYPE html>
-<html class="light" lang="en"><head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Tina Cleaning Team - Melbourne's Trusted Cleaning Service</title>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;900&amp;family=Noto+Sans:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<script id="tailwind-config">
-        tailwind.config = {
-            darkMode: "class",
-            theme: {
-                extend: {
-                    colors: {
-                        "primary": "#22c55e", // Vibrant Green
-                        "background-light": "#f4fdf7", // Fresh minty white
-                        "background-dark": "#112218", // Dark deep green
-                        "surface-light": "#ffffff",
-                        "surface-dark": "#1a2e22",
-                    },
-                    fontFamily: {
-                        "display": ["Be Vietnam Pro", "Noto Sans", "sans-serif"]
-                    },
-                    borderRadius: {
-                        "DEFAULT": "0.25rem",
-                        "lg": "0.5rem",
-                        "xl": "0.75rem",
-                        "full": "9999px"
-                    },
-                },
+<html class="light" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Clean &amp; Shine - Home Cleaning Services</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script src="booking-tabs.js" defer></script>
+    <script src="review-carousel.js" defer></script>
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#13ec5b",
+              "background-light": "#f6f8f6",
+              "background-dark": "#102216",
             },
-        }
+            fontFamily: {
+              display: ["Manrope", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              "2xl": "1rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
     </script>
-</head>
-<body class="bg-background-light dark:bg-background-dark text-[#1b0e0e] font-display overflow-x-hidden">
-<header class="sticky top-0 z-50 w-full bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-sm border-b border-gray-200 dark:border-gray-800">
-<div class="px-4 lg:px-40 flex justify-center w-full">
-<div class="flex items-center justify-between w-full max-w-[960px] py-3">
-<div class="flex items-center gap-2 text-[#1b0e0e] dark:text-white">
-<div class="text-primary">
-<span class="material-symbols-outlined text-[32px]">cleaning_services</span>
-</div>
-<h2 class="text-lg font-bold leading-tight tracking-[-0.015em]">Tina Cleaning Team</h2>
-</div>
-<div class="hidden md:flex flex-1 justify-end items-center gap-8">
-<nav class="flex items-center gap-6">
-<a class="text-[#1b0e0e] dark:text-white text-sm font-medium hover:text-primary transition-colors" href="#services">Services</a>
-<a class="text-[#1b0e0e] dark:text-white text-sm font-medium hover:text-primary transition-colors" href="#why-us">Why Us</a>
-<a class="text-[#1b0e0e] dark:text-white text-sm font-medium hover:text-primary transition-colors" href="#areas">Service Areas</a>
-</nav>
-<a class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary hover:bg-green-600 transition-colors text-white text-sm font-bold leading-normal tracking-[0.015em]" href="#contact">
-<span class="truncate">Book Now</span>
-</a>
-</div>
-<button class="md:hidden text-[#1b0e0e] dark:text-white">
-<span class="material-symbols-outlined">menu</span>
-</button>
-</div>
-</div>
-</header>
-<section class="relative w-full flex justify-center py-12 md:py-20 px-4 lg:px-40">
-<div class="max-w-[960px] w-full flex flex-col-reverse md:flex-row gap-8 md:gap-12 items-center">
-<div class="flex flex-col gap-6 md:w-1/2">
-<div class="flex flex-col gap-3 text-left">
-<h1 class="text-[#1b0e0e] dark:text-white text-4xl md:text-5xl font-black leading-tight tracking-[-0.033em]">
-                        Spotless Cleaning for Melbourne Homes &amp; Offices
-                    </h1>
-<p class="text-[#1b0e0e]/80 dark:text-white/80 text-base md:text-lg leading-normal max-w-[480px]">
-                        Trusted local team serving Western &amp; Northern Suburbs. We guarantee a fresh, hygienic environment for your family or business.
-                    </p>
-<div class="flex items-center gap-2 mt-2">
-<div class="flex text-yellow-500">
-<span class="material-symbols-outlined text-[20px] fill-1">star</span>
-<span class="material-symbols-outlined text-[20px] fill-1">star</span>
-<span class="material-symbols-outlined text-[20px] fill-1">star</span>
-<span class="material-symbols-outlined text-[20px] fill-1">star</span>
-<span class="material-symbols-outlined text-[20px] fill-1">star</span>
-</div>
-<span class="text-sm font-medium text-[#1b0e0e] dark:text-white">4.9/5 from 200+ locals</span>
-</div>
-</div>
-<div class="flex flex-wrap gap-3">
-<a class="flex min-w-[140px] cursor-pointer items-center justify-center rounded-lg h-12 px-6 bg-primary hover:bg-green-600 transition-colors text-white text-base font-bold tracking-[0.015em] shadow-lg shadow-green-200 dark:shadow-none" href="#contact">
-                        Get a Free Quote
-                    </a>
-<a class="flex min-w-[140px] cursor-pointer items-center justify-center rounded-lg h-12 px-6 bg-white dark:bg-surface-dark border border-gray-200 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors text-[#1b0e0e] dark:text-white text-base font-bold tracking-[0.015em]" href="#services">
-                        Our Services
-                    </a>
-</div>
-</div>
-<div class="w-full md:w-1/2">
-<div class="w-full aspect-[4/3] bg-center bg-no-repeat bg-cover rounded-xl shadow-xl overflow-hidden relative" data-alt="Professional cleaner smiling in a bright clean living room holding cleaning supplies" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAlBvjHpZ0QnpOzdYTgBlYeQpkyn0lmLLy5MqbLcU8raggC5RltSDghTbI14Rmm6y_8MauXNmPl3IyD-OAe1hbu4bcFGupD6P_I2f38PzdfXR5ufV2k2nWemSfPpGb_aWijOLH9lb7lu5qopVONmS9X6c8ENRolPcchHO-60Fj-Rf7mvED86EAs8VHTIAZho4A9c4Yyztkdffss7egdfTk868BXelSDsialyT9uwgSfTmKyN3zTen6lDyj9QwQcpPgBKQBUeaIq--o");'>
-<div class="absolute inset-0 bg-gradient-to-tr from-black/10 to-transparent"></div>
-</div>
-</div>
-</div>
-</section>
-<section class="relative w-full flex flex-col items-center py-16 px-4 lg:px-40 bg-white dark:bg-surface-dark" id="services">
-<div class="max-w-[960px] w-full flex flex-col gap-10">
-<div class="flex flex-col gap-4 text-center md:text-left">
-<h2 class="text-[#1b0e0e] dark:text-white text-3xl md:text-4xl font-bold tracking-tight">Our Cleaning Services</h2>
-<p class="text-[#1b0e0e]/70 dark:text-white/70 text-base max-w-[600px]">
-                    We offer a wide range of services tailored to your specific needs, from regular home maintenance to one-off deep cleans.
-                </p>
-</div>
-<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-<div class="group flex flex-col gap-4 rounded-xl border border-gray-200 dark:border-gray-700 bg-background-light dark:bg-background-dark p-6 hover:shadow-lg transition-shadow duration-300">
-<div class="size-12 rounded-full bg-primary/10 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-colors">
-<span class="material-symbols-outlined text-[28px]">home</span>
-</div>
-<div class="flex flex-col gap-2">
-<h3 class="text-[#1b0e0e] dark:text-white text-lg font-bold">Residential Cleaning</h3>
-<p class="text-[#1b0e0e]/70 dark:text-white/70 text-sm leading-relaxed">Regular or deep cleaning for kitchens, bathrooms, and living areas.</p>
-</div>
-</div>
-<div class="group flex flex-col gap-4 rounded-xl border border-gray-200 dark:border-gray-700 bg-background-light dark:bg-background-dark p-6 hover:shadow-lg transition-shadow duration-300">
-<div class="size-12 rounded-full bg-primary/10 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-colors">
-<span class="material-symbols-outlined text-[28px]">apartment</span>
-</div>
-<div class="flex flex-col gap-2">
-<h3 class="text-[#1b0e0e] dark:text-white text-lg font-bold">Commercial Cleaning</h3>
-<p class="text-[#1b0e0e]/70 dark:text-white/70 text-sm leading-relaxed">Office maintenance to keep your workspace professional and hygienic.</p>
-</div>
-</div>
-<div class="group flex flex-col gap-4 rounded-xl border border-gray-200 dark:border-gray-700 bg-background-light dark:bg-background-dark p-6 hover:shadow-lg transition-shadow duration-300">
-<div class="size-12 rounded-full bg-primary/10 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-colors">
-<span class="material-symbols-outlined text-[28px]">delete</span>
-</div>
-<div class="flex flex-col gap-2">
-<h3 class="text-[#1b0e0e] dark:text-white text-lg font-bold">Rubbish Removal</h3>
-<p class="text-[#1b0e0e]/70 dark:text-white/70 text-sm leading-relaxed">Hassle-free removal of household clutter and garden waste.</p>
-</div>
-</div>
-<div class="group flex flex-col gap-4 rounded-xl border border-gray-200 dark:border-gray-700 bg-background-light dark:bg-background-dark p-6 hover:shadow-lg transition-shadow duration-300">
-<div class="size-12 rounded-full bg-primary/10 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-colors">
-<span class="material-symbols-outlined text-[28px]">build</span>
-</div>
-<div class="flex flex-col gap-2">
-<h3 class="text-[#1b0e0e] dark:text-white text-lg font-bold">House Maintenance</h3>
-<p class="text-[#1b0e0e]/70 dark:text-white/70 text-sm leading-relaxed">General repairs, handyman tasks, and upkeep around the home.</p>
-</div>
-</div>
-</div>
-</div>
-</section>
-<section class="w-full flex justify-center py-16 px-4 lg:px-40 bg-background-light dark:bg-background-dark" id="why-us">
-<div class="max-w-[960px] w-full flex flex-col md:flex-row gap-12 items-center">
-<div class="w-full md:w-1/2 flex flex-col gap-6">
-<h2 class="text-[#1b0e0e] dark:text-white text-3xl md:text-4xl font-bold tracking-tight">Why Choose Tina Cleaning Team?</h2>
-<p class="text-[#1b0e0e]/70 dark:text-white/70 text-lg">We are not just cleaners; we are your partners in home hygiene. Our team is dedicated to providing the highest standard of service.</p>
-<ul class="flex flex-col gap-4 mt-2">
-<li class="flex items-center gap-3">
-<span class="material-symbols-outlined text-primary">verified_user</span>
-<span class="text-[#1b0e0e] dark:text-white font-medium">Police Checked &amp; Insured Staff</span>
-</li>
-<li class="flex items-center gap-3">
-<span class="material-symbols-outlined text-primary">eco</span>
-<span class="text-[#1b0e0e] dark:text-white font-medium">Eco-friendly &amp; Safe Products</span>
-</li>
-<li class="flex items-center gap-3">
-<span class="material-symbols-outlined text-primary">thumb_up</span>
-<span class="text-[#1b0e0e] dark:text-white font-medium">100% Satisfaction Guarantee</span>
-</li>
-<li class="flex items-center gap-3">
-<span class="material-symbols-outlined text-primary">schedule</span>
-<span class="text-[#1b0e0e] dark:text-white font-medium">Reliable &amp; Punctual Service</span>
-</li>
-</ul>
-</div>
-<div class="w-full md:w-1/2 grid grid-cols-2 gap-4">
-<div class="aspect-square bg-gray-200 rounded-lg bg-cover bg-center" data-alt="Close up of cleaning with a cloth" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB1XyWnCL96nlkXciS7eAmYY0mnzK1_uPwc8uBEQ3X_gXNuSgDwMBLCq3MOvPPqJtACrIMpxwXUrAHb6m_PGeGFQV76tZy8wQqrzVS1hSTPTAwGtUpml9ZZ4YzHK4irIhW9BM77WSXZWyrJBh3FCdCkE7Bw6BQlSFd68x0rkSXfYr-sugGA9iVCVbsqFT_NObF704Fxub4BKTnrlf1Ca0k1usHwUuOdZPVmD9NxnV5LeC1QmSk7wmZk2tX3vFku2JUXfZv_qfDv5i0');"></div>
-<div class="aspect-square bg-gray-200 rounded-lg bg-cover bg-center mt-8" data-alt="Clean kitchen interior" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCM6Vom7J4A9cuHFMNb8RbM5qlt3Laa-HLOzhK0e6EbdwPPGwx8_aCzqZ-tqD6IZ8428XUNdjAYnmZDZIF0n4QFFv8wrGOMWGNLkwf9LPSfbKo46XwNdqpez29vgTlA5dhjeuqLAAGc7DzvJBOneag87UlrSnxan85qX6VUO2k_c4A9fZXBBtxdhmfcFeuG-YO7n_vFQXotqZqsZ1NHNK_zVglpc3ZRkcZhWDoyxhANcpcFe4FIa5Ipik5mQT_D3Cl0HGbi5niVLhc');"></div>
-</div>
-</div>
-</section>
-<section class="w-full flex justify-center py-16 px-4 lg:px-40 bg-primary/5 dark:bg-surface-dark" id="areas">
-<div class="max-w-[960px] w-full flex flex-col items-center text-center gap-8">
-<h2 class="text-[#1b0e0e] dark:text-white text-3xl font-bold tracking-tight">Serving Melbourne's West &amp; North</h2>
-<p class="text-[#1b0e0e]/70 dark:text-white/70 max-w-2xl">
-                Our local team is ready to serve you. We cover a wide range of suburbs to ensure your home or office gets the attention it deserves.
+    <style>
+      .hide-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .hide-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+    </style>
+  </head>
+  <body
+    class="bg-background-light dark:bg-background-dark font-display text-gray-900 dark:text-gray-100 overflow-x-hidden"
+  >
+    <header
+      class="sticky top-0 z-50 w-full bg-[#f8fcf9] dark:bg-[#102216] border-b border-[#e7f3eb] dark:border-[#1e3a29]"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-16 md:h-20">
+          <div class="flex items-center gap-3">
+            <div class="w-8 h-8 text-primary">
+              <span class="material-symbols-outlined text-4xl"
+                >local_laundry_service</span
+              >
+            </div>
+            <span
+              class="text-xl font-bold tracking-tight text-[#0d1b12] dark:text-white"
+              >Clean &amp; Shine</span
+            >
+          </div>
+          <nav class="hidden md:flex items-center gap-8">
+            <a
+              class="text-sm font-medium text-gray-700 dark:text-gray-300 hover:text-primary transition-colors"
+              href="#"
+              >Home</a
+            >
+            <a
+              class="text-sm font-medium text-gray-700 dark:text-gray-300 hover:text-primary transition-colors"
+              href="#services"
+              >Services</a
+            >
+            <a
+              class="text-sm font-medium text-gray-700 dark:text-gray-300 hover:text-primary transition-colors"
+              href="#reviews"
+              >Reviews</a
+            >
+            <a
+              class="text-sm font-medium text-gray-700 dark:text-gray-300 hover:text-primary transition-colors"
+              href="#faq"
+              >FAQ</a
+            >
+          </nav>
+          <div class="flex items-center gap-4">
+            <a
+              class="hidden sm:flex items-center justify-center h-10 px-6 bg-primary hover:bg-green-400 text-[#0d1b12] text-sm font-bold rounded-lg transition-colors shadow-sm"
+              href="#book"
+            >
+              Book Now
+            </a>
+            <button class="md:hidden p-2 text-gray-600 dark:text-gray-300">
+              <span class="material-symbols-outlined">menu</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section
+        class="relative bg-background-light dark:bg-background-dark py-12 lg:py-20"
+      >
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col lg:flex-row gap-12 items-center">
+            <div
+              class="w-full lg:w-1/2 flex flex-col gap-6 text-center lg:text-left"
+            >
+              <h1
+                class="text-4xl md:text-5xl lg:text-6xl font-black leading-tight tracking-tight text-[#0d1b12] dark:text-white"
+              >
+                Reliable Local Cleaning Team You Can Trust
+              </h1>
+              <p class="text-lg text-gray-600 dark:text-gray-400 font-medium">
+                Local service • Certified workers • Free quotes
+              </p>
+              <div
+                class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start pt-4"
+              >
+                <a
+                  class="flex items-center justify-center h-12 px-8 bg-primary hover:bg-green-400 text-[#0d1b12] text-base font-bold rounded-lg shadow-md transition-all transform hover:-translate-y-0.5"
+                  href="#book"
+                >
+                  Book a Cleaning
+                </a>
+                <button
+                  class="flex items-center justify-center h-12 px-8 bg-white dark:bg-[#1a3524] border border-[#cfe7d7] dark:border-[#2a4a35] text-[#0d1b12] dark:text-white text-base font-bold rounded-lg hover:bg-gray-50 dark:hover:bg-[#22422f] transition-colors"
+                >
+                  Get a Free Quote
+                </button>
+              </div>
+              <div
+                class="flex items-center justify-center lg:justify-start gap-6 mt-4 text-sm font-semibold text-gray-500 dark:text-gray-400"
+              >
+                <div class="flex items-center gap-1">
+                  <span class="material-symbols-outlined text-primary text-xl"
+                    >verified_user</span
+                  >
+                  Fully Insured
+                </div>
+                <div class="flex items-center gap-1">
+                  <span class="material-symbols-outlined text-primary text-xl"
+                    >security</span
+                  >
+                  Police Checked
+                </div>
+              </div>
+            </div>
+            <div class="w-full lg:w-1/2">
+              <div
+                class="relative aspect-[4/3] w-full rounded-2xl overflow-hidden shadow-2xl group"
+              >
+                <div
+                  class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent z-10"
+                ></div>
+                <div
+                  class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-105"
+                  data-alt="Professional cleaner in uniform organizing a bright living room"
+                  style="
+                    background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCr9Msshaz7M8Tr2qTdr04IeDNp8qtSIJHVkaRmcACbzzB7fK_5iEwHnzRADc9nCmXVvc6cM3tMvgmnCJKh7DjhwVyvIfnLvebFRyYQy4w0v5J-B-zbCO8DTYFRrarqN-kQYpVJawbwakOHQF3fo1JxpAG8XIjQG43_ZtfTxSdUeZaifmLJ3Dumr4Mc3ylt-6tIGdPc7jxEybUUQ07nSrn9jI1SKp4V-OsRP97AUGt2ukGL0bf0rGBkaAgXf_HrHoQwQaCuEP58Ff0');
+                  "
+                ></div>
+                <div
+                  class="absolute bottom-6 left-6 z-20 bg-white/95 dark:bg-[#102216]/95 backdrop-blur-sm p-4 rounded-xl shadow-lg border border-gray-100 dark:border-gray-800 max-w-xs"
+                >
+                  <div class="flex items-center gap-3">
+                    <div class="flex -space-x-3">
+                      <img
+                        alt="User avatar"
+                        class="w-10 h-10 rounded-full border-2 border-white dark:border-[#102216]"
+                        data-alt="Avatar of a happy customer"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1SGFr93d5uDD4huzfs-lP3DXJ2uBNZ6NLzq-tdQ-KWWcJRGLDqNU_sguSSE4VImZQeU8-le1W8l4JNHDeLKqULCH9KVM5TIkO_C5L2R3227Ry9IPuxarNSscDmJ1Hc0QVI0fm3xk23z7lcdBL-5djjWegMqKdKMfhQpyDXPDeMB2FfaoarmREwAj2pxhiPpYuQQqInchU7oW_TC_CpgPzYSbn4xs9jTQs_vD3ziZmt07aGHFIOJP53FeUpKbB45S08tVVBPtkTr0"
+                      />
+                      <img
+                        alt="User avatar"
+                        class="w-10 h-10 rounded-full border-2 border-white dark:border-[#102216]"
+                        data-alt="Avatar of a happy customer"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWp6iTLsk5QANgsI1yUU0akCWvoUtc_3HAkikBz-wEe9Sfw_CAD6MOWVtz2peY71HabrDNaW4iWfDUWWCRq_tvbT2YIiUnvqvNh2jBaa4sLpSbjQlqbPwA-pqgRkF0HzW-GdQhC0zWnJsEKyOKQ516aiVUdGNIikWXOJXl4iAqygSqR7cFXyDY_HziV0Ak2bXyLGqtjs5X-SBk4dvyaZlNbVomRYgw0txVPR1__Q7vAOCGd9_NYFhHhmNPBcy14ju_ru7I6FCIOHc"
+                      />
+                      <div
+                        class="w-10 h-10 rounded-full border-2 border-white dark:border-[#102216] bg-primary flex items-center justify-center text-xs font-bold text-[#0d1b12]"
+                      >
+                        +2k
+                      </div>
+                    </div>
+                    <div class="flex flex-col">
+                      <span class="font-bold text-[#0d1b12] dark:text-white"
+                        >Happy Clients</span
+                      >
+                      <div class="flex text-yellow-500 text-xs">
+                        <span
+                          class="material-symbols-outlined text-[16px] fill-current"
+                          >star</span
+                        >
+                        <span
+                          class="material-symbols-outlined text-[16px] fill-current"
+                          >star</span
+                        >
+                        <span
+                          class="material-symbols-outlined text-[16px] fill-current"
+                          >star</span
+                        >
+                        <span
+                          class="material-symbols-outlined text-[16px] fill-current"
+                          >star</span
+                        >
+                        <span
+                          class="material-symbols-outlined text-[16px] fill-current"
+                          >star</span
+                        >
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="py-16 bg-[#f0fdf4] dark:bg-[#0b180f]" id="book">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6">
+            <div class="text-center mb-10">
+            <h2 class="text-3xl font-bold text-[#0d1b12] dark:text-white mb-3">
+                Book Your Service
+            </h2>
+            <p class="text-gray-600 dark:text-gray-400">
+                Tell us what you need, and we'll handle the rest.
             </p>
-<div class="w-full h-64 bg-gray-200 rounded-xl overflow-hidden relative shadow-inner" data-alt="Map showing Melbourne area">
-<div class="absolute inset-0 bg-cover bg-center opacity-60" data-location="Melbourne" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAJaeGP_lMAiVA5zoFg_eekZdvT-RBMV9k_CErLrLoSsGl9K9BtF2H7extvU28puxkmT01uHS-2jWqRl3Pone-UrTcOGKNW-FaOwZgl7Rt0vu11t_z1Waqrot152_WZbWS9LwpIQ0IjkaUSp4rO_wwzWjb2zSE4A5L_lSCM8neOI3SK1lfpUhKeoknScIvdsfO5QG2AMRAx-CjLiuiFL4XI22xgW7AnYzXp1bWjsHrv13wSBeOrS2pXM5-A0WCTqxjEfujvJfFgFK4');"></div>
-<div class="absolute inset-0 flex items-center justify-center bg-primary/20 backdrop-blur-[1px]">
-<div class="bg-white dark:bg-surface-dark p-6 rounded-lg shadow-lg max-w-sm w-full mx-4">
-<h3 class="font-bold text-lg mb-4 text-[#1b0e0e] dark:text-white">Our Main Service Areas</h3>
-<div class="flex flex-wrap gap-2 justify-center">
-<span class="px-3 py-1 bg-gray-100 dark:bg-gray-800 rounded-full text-sm font-medium">Footscray</span>
-<span class="px-3 py-1 bg-gray-100 dark:bg-gray-800 rounded-full text-sm font-medium">Essendon</span>
-<span class="px-3 py-1 bg-gray-100 dark:bg-gray-800 rounded-full text-sm font-medium">Brunswick</span>
-<span class="px-3 py-1 bg-gray-100 dark:bg-gray-800 rounded-full text-sm font-medium">Moonee Ponds</span>
-<span class="px-3 py-1 bg-gray-100 dark:bg-gray-800 rounded-full text-sm font-medium">Coburg</span>
-<span class="px-3 py-1 bg-gray-100 dark:bg-gray-800 rounded-full text-sm font-medium">Sunshine</span>
-</div>
-</div>
-</div>
-</div>
-</div>
-</section>
-<section class="w-full flex justify-center py-20 px-4 lg:px-40 bg-white dark:bg-background-dark" id="contact">
-<div class="max-w-[960px] w-full bg-background-light dark:bg-surface-dark rounded-2xl p-6 md:p-12 shadow-xl border border-gray-200 dark:border-gray-800 flex flex-col md:flex-row gap-10">
-<div class="flex-1 flex flex-col gap-6">
-<div>
-<h2 class="text-3xl font-bold text-[#1b0e0e] dark:text-white mb-2">Book Your Clean Today</h2>
-<p class="text-[#1b0e0e]/70 dark:text-white/70">Fill out the form and we'll get back to you within 24 hours to confirm your appointment.</p>
-</div>
-<div class="flex flex-col gap-4">
-<div class="flex items-center gap-3">
-<div class="size-10 rounded-full bg-primary/10 flex items-center justify-center text-primary">
-<span class="material-symbols-outlined">call</span>
-</div>
-<div>
-<p class="text-xs text-gray-500 font-bold uppercase tracking-wider">Call Us</p>
-<p class="font-medium text-[#1b0e0e] dark:text-white">0400 123 456</p>
-</div>
-</div>
-<div class="flex items-center gap-3">
-<div class="size-10 rounded-full bg-primary/10 flex items-center justify-center text-primary">
-<span class="material-symbols-outlined">mail</span>
-</div>
-<div>
-<p class="text-xs text-gray-500 font-bold uppercase tracking-wider">Email Us</p>
-<p class="font-medium text-[#1b0e0e] dark:text-white">hello@tinacleaning.com.au</p>
-</div>
-</div>
-</div>
-</div>
-<div class="flex-1 bg-white dark:bg-background-dark rounded-xl p-6 shadow-sm border border-gray-100 dark:border-gray-700">
-<form class="flex flex-col gap-4">
-<div class="flex flex-col gap-1">
-<label class="text-sm font-bold text-[#1b0e0e] dark:text-white">Full Name</label>
-<input class="w-full h-11 px-4 rounded-lg bg-background-light dark:bg-surface-dark border border-gray-300 dark:border-gray-600 focus:outline-none focus:ring-2 focus:ring-primary/50 transition-all" placeholder="John Doe" type="text"/>
-</div>
-<div class="flex flex-col gap-1">
-<label class="text-sm font-bold text-[#1b0e0e] dark:text-white">Phone Number</label>
-<input class="w-full h-11 px-4 rounded-lg bg-background-light dark:bg-surface-dark border border-gray-300 dark:border-gray-600 focus:outline-none focus:ring-2 focus:ring-primary/50 transition-all" placeholder="0400 000 000" type="tel"/>
-</div>
-<div class="grid grid-cols-2 gap-4">
-<div class="flex flex-col gap-1">
-<label class="text-sm font-bold text-[#1b0e0e] dark:text-white">Service Type</label>
-<select class="w-full h-11 px-4 rounded-lg bg-background-light dark:bg-surface-dark border border-gray-300 dark:border-gray-600 focus:outline-none focus:ring-2 focus:ring-primary/50 transition-all">
-<option>Residential Clean</option>
-<option>Commercial Clean</option>
-<option>Deep Clean</option>
-<option>Rubbish Removal</option>
-<option>Maintenance</option>
-</select>
-</div>
-<div class="flex flex-col gap-1">
-<label class="text-sm font-bold text-[#1b0e0e] dark:text-white">Preferred Date</label>
-<input class="w-full h-11 px-4 rounded-lg bg-background-light dark:bg-surface-dark border border-gray-300 dark:border-gray-600 focus:outline-none focus:ring-2 focus:ring-primary/50 transition-all text-gray-500" type="date"/>
-</div>
-</div>
-<div class="flex flex-col gap-1">
-<label class="text-sm font-bold text-[#1b0e0e] dark:text-white">Message (Optional)</label>
-<textarea class="w-full p-4 rounded-lg bg-background-light dark:bg-surface-dark border border-gray-300 dark:border-gray-600 focus:outline-none focus:ring-2 focus:ring-primary/50 transition-all h-24 resize-none" placeholder="Any specific requirements?"></textarea>
-</div>
-<button class="mt-2 w-full h-12 rounded-lg bg-primary hover:bg-green-600 transition-colors text-white font-bold tracking-wide shadow-md" type="button">
-                        Get Free Quote
-                    </button>
-</form>
-</div>
-</div>
-</section>
-<footer class="w-full bg-white dark:bg-surface-dark border-t border-gray-200 dark:border-gray-800 py-10 px-4 lg:px-40">
-<div class="max-w-[960px] mx-auto w-full flex flex-col md:flex-row justify-between items-center gap-6">
-<div class="flex items-center gap-2 text-[#1b0e0e] dark:text-white">
-<span class="material-symbols-outlined text-primary text-[24px]">cleaning_services</span>
-<span class="text-lg font-bold">Tina Cleaning Team</span>
-</div>
-<p class="text-sm text-gray-500 text-center md:text-right">
-                © 2023 Tina Cleaning Team Melbourne. All rights reserved.<br/>
-<span class="text-xs">Serving the Western &amp; Northern Suburbs.</span>
-</p>
-</div>
-</footer>
-</body></html>
+            </div>
+            
+            <div class="bg-white dark:bg-[#152e1e] rounded-2xl shadow-xl overflow-hidden border border-[#e7f3eb] dark:border-[#2a4a35]">
+            
+            <!-- Tab Navigation -->
+            <div class="flex border-b border-[#e7f3eb] dark:border-[#2a4a35] relative">
+                <button class="flex-1 py-4 text-sm font-bold text-gray-500 dark:text-gray-400 hover:text-primary hover:bg-gray-50 dark:hover:bg-[#1a3524] transition-colors">
+                Normal Customer
+                </button>
+                <button class="flex-1 py-4 text-sm font-bold text-[#0d1b12] dark:text-white bg-green-50/50 dark:bg-[#1a3524]">
+                NDIS Self-Managed
+                </button>
+                <button class="flex-1 py-4 text-sm font-bold text-gray-500 dark:text-gray-400 hover:text-primary hover:bg-gray-50 dark:hover:bg-[#1a3524] transition-colors">
+                NDIS Agency
+                </button>
+            </div>
+
+            <!-- Form Content -->
+            <div class="p-6 md:p-8">
+                
+                <!-- NDIS Notice -->
+                <div class="flex items-start gap-3 p-4 mb-8 bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-800 rounded-lg text-amber-800 dark:text-amber-200" style="display: flex;">
+                <span class="material-symbols-outlined text-xl mt-0.5">warning</span>
+                <p class="text-sm font-medium">
+                    NDIS services have a minimum booking time of 2 hours.
+                </p>
+                </div>
+
+                <form class="space-y-6">
+                
+                <!-- Client Information Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    
+                    <!-- Full Name -->
+                    <label class="block">
+                    <span class="text-sm font-semibold text-gray-700 dark:text-gray-300 mb-1 block">Full Name</span>
+                    <input
+                        class="w-full h-12 px-4 rounded-lg border-gray-300 dark:border-gray-600 bg-white dark:bg-[#102216] focus:border-primary focus:ring-primary dark:text-white"
+                        placeholder="John Doe"
+                        type="text"
+                    />
+                    </label>
+
+                    <!-- Email Address -->
+                    <label class="block">
+                    <span class="text-sm font-semibold text-gray-700 dark:text-gray-300 mb-1 block">Email Address</span>
+                    <input
+                        class="w-full h-12 px-4 rounded-lg border-gray-300 dark:border-gray-600 bg-white dark:bg-[#102216] focus:border-primary focus:ring-primary dark:text-white"
+                        placeholder="john@example.com"
+                        type="email"
+                    />
+                    </label>
+
+                    <!-- Phone Number -->
+                    <label class="block">
+                    <span class="text-sm font-semibold text-gray-700 dark:text-gray-300 mb-1 block">Phone Number</span>
+                    <input
+                        class="w-full h-12 px-4 rounded-lg border-gray-300 dark:border-gray-600 bg-white dark:bg-[#102216] focus:border-primary focus:ring-primary dark:text-white"
+                        placeholder="0400 000 000"
+                        type="tel"
+                    />
+                    </label>
+
+                    <!-- NDIS Number (shown for Self-Managed & Agency) -->
+                    <label class="block" style="display: block;">
+                    <span class="text-sm font-semibold text-gray-700 dark:text-gray-300 mb-1 block">NDIS Number</span>
+                    <input
+                        class="w-full h-12 px-4 rounded-lg border-gray-300 dark:border-gray-600 bg-white dark:bg-[#102216] focus:border-primary focus:ring-primary dark:text-white"
+                        placeholder="9 digits"
+                        type="text"
+                    />
+                    </label>
+
+                    <!-- Agency Name (only for NDIS Agency) -->
+                    <label class="block" style="display: none;">
+                    <span class="text-sm font-semibold text-gray-700 dark:text-gray-300 mb-1 block">Agency Name</span>
+                    <input
+                        class="w-full h-12 px-4 rounded-lg border-gray-300 dark:border-gray-600 bg-white dark:bg-[#102216] focus:border-primary focus:ring-primary dark:text-white"
+                        placeholder="Care Agency Pty Ltd"
+                        type="text"
+                    />
+                    </label>
+
+                    <!-- Agency Email (only for NDIS Agency) -->
+                    <label class="block" style="display: none;">
+                    <span class="text-sm font-semibold text-gray-700 dark:text-gray-300 mb-1 block">Agency Email</span>
+                    <input
+                        class="w-full h-12 px-4 rounded-lg border-gray-300 dark:border-gray-600 bg-white dark:bg-[#102216] focus:border-primary focus:ring-primary dark:text-white"
+                        placeholder="agency@example.com"
+                        type="email"
+                    />
+                    </label>
+
+                </div>
+
+                <!-- Service Address -->
+                <label class="block">
+                    <span class="text-sm font-semibold text-gray-700 dark:text-gray-300 mb-1 block">Service Address</span>
+                    <input
+                    class="w-full h-12 px-4 rounded-lg border-gray-300 dark:border-gray-600 bg-white dark:bg-[#102216] focus:border-primary focus:ring-primary dark:text-white"
+                    placeholder="123 Example St, Melbourne VIC"
+                    type="text"
+                    />
+                </label>
+
+                <!-- Date and Service Type -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <label class="block">
+                    <span class="text-sm font-semibold text-gray-700 dark:text-gray-300 mb-1 block">Preferred Date</span>
+                    <input
+                        class="w-full h-12 px-4 rounded-lg border-gray-300 dark:border-gray-600 bg-white dark:bg-[#102216] focus:border-primary focus:ring-primary dark:text-white"
+                        type="date"
+                    />
+                    </label>
+                    <label class="block">
+                    <span class="text-sm font-semibold text-gray-700 dark:text-gray-300 mb-1 block">Service Type</span>
+                    <select class="w-full h-12 px-4 rounded-lg border-gray-300 dark:border-gray-600 bg-white dark:bg-[#102216] focus:border-primary focus:ring-primary dark:text-white">
+                        <option>Standard Home Clean</option>
+                        <option>Deep Clean</option>
+                        <option>End of Lease</option>
+                    </select>
+                    </label>
+                </div>
+
+                <!-- Notes -->
+                <label class="block">
+                    <span class="text-sm font-semibold text-gray-700 dark:text-gray-300 mb-1 block">Notes / Special Requirements</span>
+                    <textarea
+                    class="w-full h-24 px-4 py-3 rounded-lg border-gray-300 dark:border-gray-600 bg-white dark:bg-[#102216] focus:border-primary focus:ring-primary dark:text-white resize-none"
+                    placeholder="Enter any specific instructions..."
+                    ></textarea>
+                </label>
+
+                <!-- Friend Invite Code -->
+                <details class="group border border-[#e7f3eb] dark:border-[#2a4a35] rounded-lg bg-gray-50 dark:bg-[#1a3524] overflow-hidden">
+                    <summary class="flex items-center justify-between p-4 cursor-pointer text-sm font-bold text-[#0d1b12] dark:text-white select-none">
+                    Have a Friend Invite Code?
+                    <span class="material-symbols-outlined transition-transform group-open:rotate-180">expand_more</span>
+                    </summary>
+                    <div class="p-4 pt-0">
+                    <input
+                        class="w-full h-10 px-3 rounded border-gray-300 dark:border-gray-600 bg-white dark:bg-[#102216] text-sm focus:border-primary focus:ring-primary"
+                        placeholder="Enter code here"
+                        type="text"
+                    />
+                    </div>
+                </details>
+
+                <!-- Submit Button -->
+                <button
+                    class="w-full h-14 bg-primary hover:bg-green-400 text-[#0d1b12] text-lg font-bold rounded-xl shadow-lg shadow-primary/20 transition-all mt-4"
+                    type="button"
+                >
+                    Confirm Booking
+                </button>
+
+                </form>
+            </div>
+            </div>
+        </div>
+        </section>
+      </section>
+      <section class="py-16 md:py-24 bg-white dark:bg-[#102216]" id="services">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="text-center mb-16">
+            <span
+              class="text-primary font-bold text-sm tracking-wider uppercase mb-2 block"
+              >Our Expertise</span
+            >
+            <h2
+              class="text-3xl md:text-4xl font-black text-[#0d1b12] dark:text-white mb-4"
+            >
+              Professional Services
+            </h2>
+            <p
+              class="text-xl text-gray-600 dark:text-gray-400 max-w-3xl mx-auto font-medium"
+            >
+              Professional, reliable, and fully insured cleaning services
+            </p>
+          </div>
+          <div class="space-y-16">
+            <div>
+              <div
+                class="flex items-center gap-4 mb-8 border-b border-gray-100 dark:border-gray-800 pb-4"
+              >
+                <span
+                  class="flex items-center justify-center w-12 h-12 rounded-xl bg-green-50 dark:bg-green-900/20 text-primary"
+                >
+                  <span class="material-symbols-outlined text-2xl">home</span>
+                </span>
+                <h3
+                  class="text-2xl md:text-3xl font-bold text-[#0d1b12] dark:text-white"
+                >
+                  Residential
+                </h3>
+              </div>
+              <div
+                class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6"
+              >
+                <div
+                  class="group p-6 rounded-2xl bg-background-light dark:bg-[#152e1e] border border-transparent hover:border-primary/30 transition-all hover:shadow-lg hover:-translate-y-1"
+                >
+                  <div
+                    class="w-12 h-12 rounded-lg bg-white dark:bg-[#1a3524] flex items-center justify-center text-primary mb-4 shadow-sm group-hover:scale-110 transition-transform"
+                  >
+                    <span class="material-symbols-outlined"
+                      >cleaning_services</span
+                    >
+                  </div>
+                  <h4
+                    class="text-lg font-bold text-[#0d1b12] dark:text-white mb-1"
+                  >
+                    House Cleaning
+                  </h4>
+                  <p class="text-sm text-gray-500 dark:text-gray-400">
+                    General cleaning for your entire home.
+                  </p>
+                </div>
+                <div
+                  class="group p-6 rounded-2xl bg-background-light dark:bg-[#152e1e] border border-transparent hover:border-primary/30 transition-all hover:shadow-lg hover:-translate-y-1"
+                >
+                  <div
+                    class="w-12 h-12 rounded-lg bg-white dark:bg-[#1a3524] flex items-center justify-center text-primary mb-4 shadow-sm group-hover:scale-110 transition-transform"
+                  >
+                    <span class="material-symbols-outlined">key</span>
+                  </div>
+                  <h4
+                    class="text-lg font-bold text-[#0d1b12] dark:text-white mb-1"
+                  >
+                    Vacate / End of Lease
+                  </h4>
+                  <p class="text-sm text-gray-500 dark:text-gray-400">
+                    Bond back guarantee cleaning.
+                  </p>
+                </div>
+                <div
+                  class="group p-6 rounded-2xl bg-background-light dark:bg-[#152e1e] border border-transparent hover:border-primary/30 transition-all hover:shadow-lg hover:-translate-y-1"
+                >
+                  <div
+                    class="w-12 h-12 rounded-lg bg-white dark:bg-[#1a3524] flex items-center justify-center text-primary mb-4 shadow-sm group-hover:scale-110 transition-transform"
+                  >
+                    <span class="material-symbols-outlined">local_florist</span>
+                  </div>
+                  <h4
+                    class="text-lg font-bold text-[#0d1b12] dark:text-white mb-1"
+                  >
+                    Spring Cleaning
+                  </h4>
+                  <p class="text-sm text-gray-500 dark:text-gray-400">
+                    Deep refresh for the new season.
+                  </p>
+                </div>
+                <div
+                  class="group p-6 rounded-2xl bg-background-light dark:bg-[#152e1e] border border-transparent hover:border-primary/30 transition-all hover:shadow-lg hover:-translate-y-1 relative overflow-hidden"
+                >
+                  <div class="absolute top-0 right-0 p-2 opacity-10">
+                    <span
+                      class="material-symbols-outlined text-6xl text-primary"
+                      >calendar_month</span
+                    >
+                  </div>
+                  <div
+                    class="w-12 h-12 rounded-lg bg-white dark:bg-[#1a3524] flex items-center justify-center text-primary mb-4 shadow-sm group-hover:scale-110 transition-transform"
+                  >
+                    <span class="material-symbols-outlined">event_repeat</span>
+                  </div>
+                  <h4
+                    class="text-lg font-bold text-[#0d1b12] dark:text-white mb-1"
+                  >
+                    One-off or Regular
+                  </h4>
+                  <p class="text-sm font-medium text-primary">
+                    Weekly • Fortnightly • Monthly
+                  </p>
+                </div>
+                <div
+                  class="group p-6 rounded-2xl bg-background-light dark:bg-[#152e1e] border border-transparent hover:border-primary/30 transition-all hover:shadow-lg hover:-translate-y-1"
+                >
+                  <div
+                    class="w-12 h-12 rounded-lg bg-white dark:bg-[#1a3524] flex items-center justify-center text-primary mb-4 shadow-sm group-hover:scale-110 transition-transform"
+                  >
+                    <span class="material-symbols-outlined">kitchen</span>
+                  </div>
+                  <h4
+                    class="text-lg font-bold text-[#0d1b12] dark:text-white mb-1"
+                  >
+                    Oven Cleaning
+                  </h4>
+                  <p class="text-sm text-gray-500 dark:text-gray-400">
+                    Degreasing and deep clean.
+                  </p>
+                </div>
+                <div
+                  class="group p-6 rounded-2xl bg-background-light dark:bg-[#152e1e] border border-transparent hover:border-primary/30 transition-all hover:shadow-lg hover:-translate-y-1"
+                >
+                  <div
+                    class="w-12 h-12 rounded-lg bg-white dark:bg-[#1a3524] flex items-center justify-center text-primary mb-4 shadow-sm group-hover:scale-110 transition-transform"
+                  >
+                    <span class="material-symbols-outlined">grid_view</span>
+                  </div>
+                  <h4
+                    class="text-lg font-bold text-[#0d1b12] dark:text-white mb-1"
+                  >
+                    Window Cleaning
+                  </h4>
+                  <p class="text-sm text-gray-500 dark:text-gray-400">
+                    Interior and exterior glass cleaning.
+                  </p>
+                </div>
+                <div
+                  class="group p-6 rounded-2xl bg-background-light dark:bg-[#152e1e] border border-transparent hover:border-primary/30 transition-all hover:shadow-lg hover:-translate-y-1 md:col-span-2 lg:col-span-1"
+                >
+                  <div
+                    class="w-12 h-12 rounded-lg bg-white dark:bg-[#1a3524] flex items-center justify-center text-primary mb-4 shadow-sm group-hover:scale-110 transition-transform"
+                  >
+                    <span class="material-symbols-outlined">layers</span>
+                  </div>
+                  <h4
+                    class="text-lg font-bold text-[#0d1b12] dark:text-white mb-1"
+                  >
+                    Carpet &amp; Upholstery
+                  </h4>
+                  <p class="text-sm text-gray-500 dark:text-gray-400">
+                    Professional steam cleaning.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div>
+              <div
+                class="flex items-center gap-4 mb-8 border-b border-gray-100 dark:border-gray-800 pb-4"
+              >
+                <span
+                  class="flex items-center justify-center w-12 h-12 rounded-xl bg-green-50 dark:bg-green-900/20 text-primary"
+                >
+                  <span class="material-symbols-outlined text-2xl"
+                    >business_center</span
+                  >
+                </span>
+                <h3
+                  class="text-2xl md:text-3xl font-bold text-[#0d1b12] dark:text-white"
+                >
+                  Commercial / NDIS
+                </h3>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div
+                  class="group p-6 rounded-2xl bg-background-light dark:bg-[#152e1e] border border-transparent hover:border-primary/30 transition-all hover:shadow-lg hover:-translate-y-1"
+                >
+                  <div
+                    class="w-12 h-12 rounded-lg bg-white dark:bg-[#1a3524] flex items-center justify-center text-primary mb-4 shadow-sm group-hover:scale-110 transition-transform"
+                  >
+                    <span class="material-symbols-outlined">desk</span>
+                  </div>
+                  <h4
+                    class="text-lg font-bold text-[#0d1b12] dark:text-white mb-1"
+                  >
+                    Office Cleaning
+                  </h4>
+                  <p class="text-sm text-gray-500 dark:text-gray-400">
+                    Workplace and corporate cleaning solutions.
+                  </p>
+                </div>
+                <div
+                  class="group p-6 rounded-2xl bg-background-light dark:bg-[#152e1e] border border-transparent hover:border-primary/30 transition-all hover:shadow-lg hover:-translate-y-1 relative overflow-hidden ring-1 ring-primary/20"
+                >
+                  <div class="absolute top-0 right-0 p-2">
+                    <span
+                      class="text-[10px] font-bold uppercase tracking-wider bg-primary text-[#0d1b12] px-2 py-0.5 rounded-full"
+                      >Certified</span
+                    >
+                  </div>
+                  <div
+                    class="w-12 h-12 rounded-lg bg-white dark:bg-[#1a3524] flex items-center justify-center text-primary mb-4 shadow-sm group-hover:scale-110 transition-transform"
+                  >
+                    <span class="material-symbols-outlined">accessible</span>
+                  </div>
+                  <h4
+                    class="text-lg font-bold text-[#0d1b12] dark:text-white mb-1"
+                  >
+                    NDIS Cleaning
+                  </h4>
+                  <p class="text-sm text-gray-500 dark:text-gray-400">
+                    Trusted provider for participants &amp; agencies.
+                  </p>
+                </div>
+                <div
+                  class="group p-6 rounded-2xl bg-background-light dark:bg-[#152e1e] border border-transparent hover:border-primary/30 transition-all hover:shadow-lg hover:-translate-y-1"
+                >
+                  <div
+                    class="w-12 h-12 rounded-lg bg-white dark:bg-[#1a3524] flex items-center justify-center text-primary mb-4 shadow-sm group-hover:scale-110 transition-transform"
+                  >
+                    <span class="material-symbols-outlined">luggage</span>
+                  </div>
+                  <h4
+                    class="text-lg font-bold text-[#0d1b12] dark:text-white mb-1"
+                  >
+                    Airbnb Cleaning
+                  </h4>
+                  <p class="text-sm text-gray-500 dark:text-gray-400">
+                    Turnover service for short-term rentals.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div>
+              <div
+                class="flex items-center gap-4 mb-8 border-b border-gray-100 dark:border-gray-800 pb-4"
+              >
+                <span
+                  class="flex items-center justify-center w-12 h-12 rounded-xl bg-green-50 dark:bg-green-900/20 text-primary"
+                >
+                  <span class="material-symbols-outlined text-2xl"
+                    >handyman</span
+                  >
+                </span>
+                <h3
+                  class="text-2xl md:text-3xl font-bold text-[#0d1b12] dark:text-white"
+                >
+                  Extra Services
+                </h3>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div
+                  class="group p-6 rounded-2xl bg-background-light dark:bg-[#152e1e] border border-transparent hover:border-primary/30 transition-all hover:shadow-lg hover:-translate-y-1"
+                >
+                  <div
+                    class="w-12 h-12 rounded-lg bg-white dark:bg-[#1a3524] flex items-center justify-center text-primary mb-4 shadow-sm group-hover:scale-110 transition-transform"
+                  >
+                    <span class="material-symbols-outlined">delete_sweep</span>
+                  </div>
+                  <h4
+                    class="text-lg font-bold text-[#0d1b12] dark:text-white mb-1"
+                  >
+                    Rubbish Removal
+                  </h4>
+                  <p class="text-sm text-gray-500 dark:text-gray-400">
+                    Disposal of household and green waste.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="py-16 bg-[#f0fdf4] dark:bg-[#0b180f] overflow-hidden" id="reviews">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-10 flex flex-col md:flex-row justify-between items-center gap-4">
+            <div class="text-center md:text-left">
+            <h2 class="text-3xl font-bold text-[#0d1b12] dark:text-white">
+                Trusted by Our Community
+            </h2>
+            <p class="text-gray-600 dark:text-gray-400 mt-2">
+                See what our locals are saying on Facebook
+            </p>
+            </div>
+            <div class="flex gap-3">
+            <button class="px-5 py-2.5 bg-blue-600 text-white text-sm font-bold rounded-lg hover:bg-blue-700 transition-colors flex items-center gap-2">
+                View More
+            </button>
+            <button class="px-5 py-2.5 bg-white dark:bg-[#1a3524] border border-gray-200 dark:border-gray-700 text-[#0d1b12] dark:text-white text-sm font-bold rounded-lg hover:bg-gray-50 transition-colors">
+                Leave a Review
+            </button>
+            </div>
+        </div>
+
+        <!-- Centered Review Cards Container -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="overflow-x-auto hide-scrollbar pb-8 -mx-4 px-4">
+            <div class="flex gap-6 w-max">
+                
+                <!-- Review Card 1 -->
+                <div class="shrink-0 w-[350px] bg-white dark:bg-[#152e1e] rounded-xl shadow-lg border border-gray-100 dark:border-[#2a4a35] p-4">
+                <div class="flex items-center gap-3 mb-3">
+                    <div
+                    class="w-10 h-10 bg-gray-200 rounded-full bg-cover"
+                    style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBB_7_jh9FCINqfliAHlqfo0G8xt_HvqPx53CNMkjNunZ-9mHG2HoS_jn9y_O5xtN1_Nd20pSjFmWdxYkxE0OW_HC72MCvNO28atANzCys1bc5N_DNTEFDoYPe6qY_mRC7NFAvZk04STiQIs9AmQDW24zR9Ut0KhTm1UVm3eBnngXLNhQnYd1txlczVoM9enU3QMD9L03vvCui9RlLeFC3U625LodTPy3BtAj1_431WoKvG9eUuQE-co6zi15OuFWicOfR2Q_368tk');"
+                    ></div>
+                    <div>
+                    <p class="font-bold text-sm dark:text-white">Sarah Jenkins</p>
+                    <p class="text-xs text-gray-500">2 days ago</p>
+                    </div>
+                    <span class="ml-auto text-blue-600 text-xl material-symbols-outlined">thumb_up</span>
+                </div>
+                <div
+                    class="h-32 bg-gray-100 dark:bg-gray-800 rounded mb-3 bg-cover bg-center"
+                    style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDU8QDVmB9kBumCI0skT-pBAEK0H_0-09_LGqB-HboNwCvgu0APLE37AdXl5h12oyEJI4NYjTpwN1Prv1mriHwNjyFk41rZGiakB5UhrH09DXwGWi5g0KxikxE9L4XaR0F-kn-uaHke4insBTjd6GWRq5Bmn8j51wPreDyV28rs7pd1NZtynJEv8W_hN8c2Wfa1xZmpULGFfbKYEO_dCV1R8y-YVY389PgOEgEewu_FU6XsVzZNdUMVVbYZNFlblCzvnRxH03d847g');"
+                ></div>
+                <p class="text-sm text-gray-600 dark:text-gray-300">
+                    "Absolutely amazing service! The team was on time and left my place sparkling clean. Highly recommend for NDIS participants."
+                </p>
+                </div>
+
+                <!-- Review Card 2 -->
+                <div class="shrink-0 w-[350px] bg-white dark:bg-[#152e1e] rounded-xl shadow-lg border border-gray-100 dark:border-[#2a4a35] p-4">
+                <div class="flex items-center gap-3 mb-3">
+                    <div
+                    class="w-10 h-10 bg-gray-200 rounded-full bg-cover"
+                    style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBidWs1a2ISKDrTws5vom4uxkomoS9VLJ4aUOekhZYtnVAsOWoyfq2ovFav7ciNg4qPmpT7JF1AmPR32Sa7nkhfnS9qlt9FN-7WE8fC2pj2YVmGUM8HPRzx8WMoQSD0aUfWCuzEJILL2bFEiDxczE_GpuXZQ_P9ZWr65AQwXI5652dz7Ml2OdDrY-KjjBC2SxYB4MVzPQjL6HpTb6GfTVwJcNpMbxfX-fG5dIvG6gnCaCxx11VBX2bKCIAQusj7vjcohzHs4olRkp0');"
+                    ></div>
+                    <div>
+                    <p class="font-bold text-sm dark:text-white">Mike Ross</p>
+                    <p class="text-xs text-gray-500">1 week ago</p>
+                    </div>
+                    <span class="ml-auto text-blue-600 text-xl material-symbols-outlined">thumb_up</span>
+                </div>
+                <div
+                    class="h-32 bg-gray-100 dark:bg-gray-800 rounded mb-3 bg-cover bg-center"
+                    style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA_O-fTstCzEHo6BwWKPmcZ_5S8_id29yNB0ktPTlpPAN2zsTLiTv4FOxBZWpbkJyAGBRa0Jd1PzflOGWpfkVdb4JPME9iayITBFD7BmKxRIXBfxrmGFkuIFVD70GwNORgRx6xjr1RHq8VSgq3ElEesX3-WKySa2D8kqAzTPYM8jPNKZVvxmYtd_iv-tzeHzRV2iohtR9NwlqF4GjbaxZtcjTUjiJ9FI3a5soq6U5OtCgvLyB4NiKF4ZYhyu_8iyuzUZmnLNcpGJ8w');"
+                ></div>
+                <p class="text-sm text-gray-600 dark:text-gray-300">
+                    "Finally a reliable cleaner in the western suburbs. They brought all their own equipment and were super friendly."
+                </p>
+                </div>
+
+                <!-- Review Card 3 -->
+                <div class="shrink-0 w-[350px] bg-white dark:bg-[#152e1e] rounded-xl shadow-lg border border-gray-100 dark:border-[#2a4a35] p-4">
+                <div class="flex items-center gap-3 mb-3">
+                    <div
+                    class="w-10 h-10 bg-gray-200 rounded-full bg-cover"
+                    style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBia6Nik8m3cWrHdxj31xfOR4XZ9HmRYc7NZCOGwzbf73qNdIRCwthCjiXKaJfjFNG7NJuzMZ4UD5MCSEt31rxmAUosQW95wNnOb_iPJJl4iiCIRIaXNRUXXxDOAeafjNHa4biyouxDLZ6vru6nnsm4gXkVYUfjdgDC0qRiypx2_ySTD4QRn4Mw3rLnOPek-BIoO-nwQRP_IiHnAjDNPXjd1gE63sQHn8pyPG6zMa7E14VqT2ha3oHatQWnjvI8g9O4_iTF6Y_OMbY');"
+                    ></div>
+                    <div>
+                    <p class="font-bold text-sm dark:text-white">Emily Blunt</p>
+                    <p class="text-xs text-gray-500">3 weeks ago</p>
+                    </div>
+                    <span class="ml-auto text-blue-600 text-xl material-symbols-outlined">thumb_up</span>
+                </div>
+                <div
+                    class="h-32 bg-gray-100 dark:bg-gray-800 rounded mb-3 bg-cover bg-center"
+                    style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA-UcOKMsmPxM1ev87kZKcOYHgXZ9r56f12rlqNOxHqeAIlKrj9fppJ9uVts7UdPOAabF3OWRkq_6UBzvtwdMCNpHaRbc6qXbK1nk3VFPHY046ewLFmafpPejnwFqS_qE8BCYbMNz0nYiu7d7zNx1FlW9vFUNIwZR0t7wSOepVEqtmQ4XX1iavBJpexHRrYzCGmJUCuc3Us6DZ1nLZrgpg-40Ud0Q8SVlxmoMxFG6wCj9qHXHd488a1xBZ1HUCEFoRGhkMEzkgF6MA');"
+                ></div>
+                <p class="text-sm text-gray-600 dark:text-gray-300">
+                    "Used them for an end of lease clean. Got my full bond back without any hassle. Will book again!"
+                </p>
+                </div>
+
+                <!-- Review Card 4 -->
+                <div class="shrink-0 w-[350px] bg-white dark:bg-[#152e1e] rounded-xl shadow-lg border border-gray-100 dark:border-[#2a4a35] p-4">
+                <div class="flex items-center gap-3 mb-3">
+                    <div
+                    class="w-10 h-10 bg-gray-200 rounded-full bg-cover"
+                    style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAZlLoCRAqKAR4xxlKCMaXJLDXCdlHHhx2U0Mv3reaIggII2PhjfD_jBa9tg2B0XPmZT1KS-krLY1WJEm1ZnZNQTYcwmiFbR2Yi9CMYb3DchaUisg_LfJM-tZCW0d6cQ45YpgSaIltI8mGyClkIrbd0k0jp0uJJzbDS9NjMm1h0uI9jgs2vfDEGNjL9kSdpg8u3J_bhecTodPKzgndp-iJc6Wmc-zuk5rASDGRSPV4ibkhI0mIaKJ_7YQYuVMRE7c9hLN4sqmFKudI');"
+                    ></div>
+                    <div>
+                    <p class="font-bold text-sm dark:text-white">David Kim</p>
+                    <p class="text-xs text-gray-500">1 month ago</p>
+                    </div>
+                    <span class="ml-auto text-blue-600 text-xl material-symbols-outlined">thumb_up</span>
+                </div>
+                <div
+                    class="h-32 bg-gray-100 dark:bg-gray-800 rounded mb-3 bg-cover bg-center"
+                    style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCHrxWQjc6ejfEQn0jLoGc-wRECikpD_J3zufwZyWQmCFKuvZghFbjrWqvtHgg_Gfs7LMNlY2p1NhaIkJSQb4oBMsj6P3g6NzN_-tqoJq6Ho30RhN-vbfps5KtBZwSw5alRuSO-RFLH43p_VJwIR4oYf_7uEhnaSHSbosWO-dKfQTKhG0zHwExFP0FiBtvqCTonJ0MdYQ9UBVd69xDNdS4z8NcwZMI9exhoKW6TGFCtkj2ipGthI28AmvmJwmwpL37lGWG5F_0HYgw');"
+                ></div>
+                <p class="text-sm text-gray-600 dark:text-gray-300">
+                    "Very professional team. They handled my NDIS paperwork perfectly which saved me so much time."
+                </p>
+                </div>
+
+            </div>
+            </div>
+        </div>
+        </section>
+      <section class="py-16 bg-white dark:bg-[#102216]" id="faq">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6">
+          <div class="text-center mb-12">
+            <h2 class="text-3xl font-bold text-[#0d1b12] dark:text-white mb-4">
+              Frequently Asked Questions
+            </h2>
+          </div>
+          <div class="space-y-4">
+            <details
+              class="group bg-background-light dark:bg-[#152e1e] rounded-lg"
+            >
+              <summary
+                class="flex items-center justify-between p-6 cursor-pointer list-none"
+              >
+                <span class="font-bold text-lg text-[#0d1b12] dark:text-white"
+                  >Do you bring your own equipment?</span
+                >
+                <span
+                  class="material-symbols-outlined transition-transform group-open:rotate-180"
+                  >expand_more</span
+                >
+              </summary>
+              <div class="px-6 pb-6 text-gray-600 dark:text-gray-400">
+                Yes, our team comes fully equipped with all necessary cleaning
+                supplies and equipment. If you have specific products you prefer
+                us to use, just let us know!
+              </div>
+            </details>
+            <details
+              class="group bg-background-light dark:bg-[#152e1e] rounded-lg"
+            >
+              <summary
+                class="flex items-center justify-between p-6 cursor-pointer list-none"
+              >
+                <span class="font-bold text-lg text-[#0d1b12] dark:text-white"
+                  >How does NDIS billing work?</span
+                >
+                <span
+                  class="material-symbols-outlined transition-transform group-open:rotate-180"
+                  >expand_more</span
+                >
+              </summary>
+              <div class="px-6 pb-6 text-gray-600 dark:text-gray-400">
+                For self-managed participants, we send the invoice directly to
+                you. For agency-managed, we can invoice your plan manager
+                directly. Just select the correct tab in the booking form.
+              </div>
+            </details>
+            <details
+              class="group bg-background-light dark:bg-[#152e1e] rounded-lg"
+            >
+              <summary
+                class="flex items-center justify-between p-6 cursor-pointer list-none"
+              >
+                <span class="font-bold text-lg text-[#0d1b12] dark:text-white"
+                  >Are your cleaners insured?</span
+                >
+                <span
+                  class="material-symbols-outlined transition-transform group-open:rotate-180"
+                  >expand_more</span
+                >
+              </summary>
+              <div class="px-6 pb-6 text-gray-600 dark:text-gray-400">
+                Absolutely. Every member of our team is fully insured and has
+                undergone a police check for your peace of mind.
+              </div>
+            </details>
+            <details
+              class="group bg-background-light dark:bg-[#152e1e] rounded-lg"
+            >
+              <summary
+                class="flex items-center justify-between p-6 cursor-pointer list-none"
+              >
+                <span class="font-bold text-lg text-[#0d1b12] dark:text-white"
+                  >What areas do you service?</span
+                >
+                <span
+                  class="material-symbols-outlined transition-transform group-open:rotate-180"
+                  >expand_more</span
+                >
+              </summary>
+              <div class="px-6 pb-6 text-gray-600 dark:text-gray-400">
+                We currently service all Western and Northern suburbs of
+                Melbourne. If you are unsure if we cover your area, please give
+                us a call!
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="bg-[#0d1b12] text-white pt-16 pb-8">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12"
+        >
+          <div>
+            <div class="flex items-center gap-2 mb-6">
+              <span class="material-symbols-outlined text-primary text-3xl"
+                >local_laundry_service</span
+              >
+              <span class="text-xl font-bold">Clean &amp; Shine</span>
+            </div>
+            <p class="text-gray-400 mb-6 text-sm leading-relaxed">
+              Professional, reliable, and friendly cleaning services for your
+              home. We take the stress out of keeping your space clean.
+            </p>
+            <div class="flex gap-4">
+              <a
+                class="w-10 h-10 rounded-full bg-white/10 hover:bg-primary hover:text-[#0d1b12] flex items-center justify-center transition-colors"
+                href="#"
+              >
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                  <path
+                    d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"
+                  ></path>
+                </svg>
+              </a>
+              <a
+                class="w-10 h-10 rounded-full bg-white/10 hover:bg-primary hover:text-[#0d1b12] flex items-center justify-center transition-colors"
+                href="#"
+              >
+                <span class="material-symbols-outlined text-xl"
+                  >photo_camera</span
+                >
+              </a>
+            </div>
+          </div>
+          <div>
+            <h4 class="text-lg font-bold mb-6">Contact Us</h4>
+            <ul class="space-y-4 text-sm text-gray-400">
+              <li class="flex items-start gap-3">
+                <span class="material-symbols-outlined text-primary">mail</span>
+                <a
+                  class="hover:text-white transition-colors"
+                  href="mailto:hello@cleanandshine.com.au"
+                  >hello@cleanandshine.com.au</a
+                >
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="material-symbols-outlined text-primary">call</span>
+                <a
+                  class="hover:text-white transition-colors"
+                  href="tel:0400000000"
+                  >0400 000 000</a
+                >
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="material-symbols-outlined text-primary"
+                  >schedule</span
+                >
+                <span>Mon - Fri: 8am - 6pm<br />Sat: 9am - 2pm</span>
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="text-lg font-bold mb-6">Service Areas</h4>
+            <ul class="space-y-2 text-sm text-gray-400">
+              <li>Western Suburbs Melbourne</li>
+              <li>Northern Suburbs Melbourne</li>
+              <li>Geelong &amp; Surf Coast</li>
+              <li>Werribee &amp; Hoppers Crossing</li>
+              <li>Footscray &amp; Yarraville</li>
+            </ul>
+          </div>
+          <div>
+            <div
+              class="bg-white/5 rounded-lg p-1 h-32 w-full mb-4 overflow-hidden relative"
+            >
+              <div
+                class="absolute inset-0 bg-cover bg-center opacity-50"
+                data-alt="Map showing service areas in Melbourne"
+                data-location="Melbourne, Australia"
+                style="
+                  background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB2j8AjetJ7xFAKLIHQOXoUpIXbFbAZX5MFVzwLOtvs_cmOx7ZmIi07XXMU0Pqcsv-B0HLBwC9BULNGzCMtUhbQoFMVZh5H-A3RUX19FvhO1aT82GXJMNByQ4a26OOUaE4STkXtG_LlvUmRhLD8Vdwwww0ZzOYJ-zNN_MfG7aDEIkWk9C_MlgWAVfuURigfhLHf5QWOfaO19cVDprUWeE0MbtOp_2XE2C5wASc4MsKpYGdxf12SMAOh5TLSR1kjrtXoNEFAATrZNPQ');
+                "
+              ></div>
+            </div>
+            <div
+              class="text-sm font-semibold text-primary flex flex-wrap gap-2"
+            >
+              <span
+                class="px-2 py-1 bg-primary/10 rounded border border-primary/20"
+                >Fully Insured</span
+              >
+              <span
+                class="px-2 py-1 bg-primary/10 rounded border border-primary/20"
+                >Certified</span
+              >
+              <span
+                class="px-2 py-1 bg-primary/10 rounded border border-primary/20"
+                >Local Team</span
+              >
+            </div>
+          </div>
+        </div>
+        <div
+          class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-gray-500"
+        >
+          <p>© 2023 Clean &amp; Shine Services. All rights reserved.</p>
+          <div class="flex gap-6">
+            <a class="hover:text-white transition-colors" href="#"
+              >Privacy Policy</a
+            >
+            <a class="hover:text-white transition-colors" href="#"
+              >Terms of Service</a
+            >
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
